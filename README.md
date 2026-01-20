@@ -1,72 +1,48 @@
-Game Store: Full-Stack MERN Application
-Developed for the Database Systems course at FAST-NUCES (Spring 2025).
+# 🎮 Game Store: Full-Stack MERN Application
+### BSAI Student at FAST-NUCES | Database Systems Final Project
 
-Project Overview
-This project is a comprehensive e-commerce platform for video games built using the MERN (MongoDB, Express, React, Node.js) stack. It demonstrates a complete software development lifecycle, from relational database design and normalization to the implementation of a responsive user interface and secure backend APIs.
-+3
+This project is a comprehensive e-commerce platform for digital gaming products. It demonstrates the integration of a NoSQL database with a modern full-stack web architecture, focusing on secure data persistence and modular backend logic.
 
-Key Features
+---
 
-User Authentication & RBAC: Secure signup and login system featuring Role-Based Access Control to distinguish between Customers and Administrators.
-+2
+# Key Features
 
+## # Security & Access Control
+* **JWT Authentication**: Implemented secure, token-based user sessions for persistent login.
+* **RBAC (Role-Based Access Control)**: Distinct interfaces for **Admins** to manage inventory and **Customers** to browse/purchase.
+* **Password Hashing**: Utilized industry-standard hashing methods to ensure user data security in the database.
 
-Dynamic Game Catalog: Browse games with real-time filtering by category (Action, Adventure, Strategy) and view detailed product specifications.
-+2
+## # E-Commerce Engine
+* **Dynamic Game Catalog**: Features interactive filtering by categories such as Action, Adventure, and Strategy.
+* **Inventory Automation**: Real-time stock tracking that updates automatically in the database when orders are finalized.
+* **Order Lifecycle**: Full shopping cart functionality with dynamic total calculation and order status tracking.
 
-
-E-Commerce Engine: A fully functional shopping cart that calculates totals dynamically and manages the order lifecycle.
-+2
-
-
-Inventory Management: Integrated inventory tracking that automatically updates stock levels when orders are placed via database triggers.
-+3
-
-
-Order History: Customers can track their order status (Processing, Shipped, Delivered) in real-time.
-
-Database Architecture
-The database was designed with strict 3rd Normal Form (3NF) principles to ensure data integrity and eliminate redundancy.
-
-
-Users Table: Handles credentials and roles.
-
-
-Games & Inventory: Manages product details and stock quantities.
+## #  Database Design
+* **Normalization**: Designed the schema up to **3rd Normal Form (3NF)** to ensure zero data redundancy.
+* **Relational Mapping**: Established structured relationships between Users, Games, Orders, and Payments.
 
 
 
-Orders & Payments: Tracks transactions and payment statuses (Success/Pending).
+---
 
-Tech Stack
+# Technical Toolbox
+* **Frontend**: React.js (Responsive Design, Hooks, Context API).
+* **Backend**: Node.js & Express.js (RESTful APIs).
+* **Database**: MongoDB (NoSQL) with Mongoose / SQL Best Practices.
+* **Security**: JavaScript (ES6+), JWT, Bcrypt.
 
-Frontend: React.js (Responsive Design).
+---
 
+#  Project Structure
+* **`/models`**: MongoDB schemas defining the structured data for Users, Games, and Orders.
+* **`/routes`**: Secure API endpoints for system functionality and authentication.
+* **`/controllers`**: Backend logic handlers for database operations and business rules.
+* **`app.js`**: Central server entry point and middleware configuration.
+* **`package.json`**: Comprehensive list of project dependencies and metadata.
 
-Backend: Node.js & Express.js.
-+1
+---
 
-Database: MongoDB (NoSQL) with Mongoose ODM.
-
-
-Security: Password hashing and back-end validation using stored logic.
-+1
-
-Project Structure
-
-/client: Frontend React components and UI logic.
-
-
-/server: Backend API routes, controllers, and database models.
-+1
-
-
-/Documentation: Includes the database schema, SQL queries, and normalization reports.
-+1
-
-Course: Database Systems (CS3001)
-
-University: National University of Computer & Emerging Sciences (FAST-NU)
-
-
-Developer: Muhammad Subhan Shahid 
+# Course Details
+* **University**: National University of Computer and Emerging Sciences (FAST-NU).
+* **Course**: Database Systems (Project Manual April 2025).
+* **Developer**: Muhammad Subhan Shahid.
